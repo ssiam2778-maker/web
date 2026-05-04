@@ -1676,7 +1676,7 @@ document.addEventListener("DOMContentLoaded",(()=>{window.history.scrollRestorat
 
 <!-- Popup Sound Text Item Toggle -->
 <script>
-document.addEventListener("DOMContentLoaded",(function(){const e=document.querySelector(".popup-sound_text_item.is-on"),t=document.querySelector(".popup-sound_text_item.is-off"),o=document.querySelector(".sound-toggle");function n(){"true"===localStorage.getItem("soundEnabled")?(e.style.display="block",t.style.display="none"):(e.style.display="none",t.style.display="block")}n(),o.addEventListener("click",(function(){setTimeout(n,50)}))}));
+document.addEventListener("DOMContentLoaded",(function(){const e=document.querySelector(".popup-sound_text_item.is-on"),t=document.querySelector(".popup-sound_text_item.is-off"),o=document.querySelector(".sound-toggle");function n(){if(e&&t){"true"===localStorage.getItem("soundEnabled")?(e.style.display="block",t.style.display="none"):(e.style.display="none",t.style.display="block")}}n(),o&&o.addEventListener("click",(function(){setTimeout(n,50)}))}));
 </script>
 
 
